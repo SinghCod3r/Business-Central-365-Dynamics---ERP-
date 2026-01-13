@@ -1,0 +1,179 @@
+{
+  "id": "83f6e245-e51a-4dcc-88a8-ce936b2e25ce",
+  "name": "Employee_Task_Day3",
+  "publisher": "Default Publisher",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+
+      "id": "d3c551dd-5903-4194-b153-04ced9d29a2c",
+
+      "name": "India Tax Base",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "1150dd8d-51da-485a-bd4a-1ee98d78c21a",
+
+      "name": "Fixed Asset Depreciation for India",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "f1d9b696-156b-4251-b542-34e549fa80e9",
+
+      "name": "India Voucher Interface",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "07729019-da51-4639-a987-3db38ccc62c7",
+
+      "name": "India Charge Group",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "eae5779e-7797-4c4c-977e-7516652b7a65",
+
+      "name": "India TDS",
+
+      "version": "27.0.38460.41644",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "eddcf82e-482c-49d1-836b-ad0284f2c5b0",
+
+      "name": "India TCS",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "2dc39818-e0f0-42b6-99eb-ba29dc5f4102",
+
+      "name": "India Gate Entry",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af",
+
+      "name": "Sustainability",
+
+      "version": "27.1.41698.41831",
+
+      "publisher": "Microsoft"
+
+ 
+
+    },
+
+    {
+
+      "id": "db643212-b7fb-4dd4-b5a8-cb44ac714461",
+
+      "name": "India GST",
+
+      "version": "27.0.38460.42355",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "050f6146-bffd-40de-942c-d0dd510ec20f",
+
+      "name": "India Reports",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "7106d701-c601-4a5f-97c2-b8b323ae2c18",
+
+      "name": "QR Generator",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    },
+
+    {
+
+      "id": "68e13fa3-217a-4be0-9141-99e5bf0ca818",
+
+      "name": "Email - SMTP Connector",
+
+      "version": "27.0.38460.39927",
+
+      "publisher": "Microsoft"
+
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 99999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ],
+  "target": "Cloud"
+}
